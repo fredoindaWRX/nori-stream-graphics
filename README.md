@@ -44,7 +44,7 @@ The layouts scale to the Browser Source size. The supplied Nori symbol is a rast
 
 Edit the HTML text and `theme.css` for your channel. Use your own approved branding for a separate creator identity. Read `USE.txt` for the pack's usage note.
 
-Join [Violent Soldiers Lounge](https://discord.gg/NJ2DqArqk) for Nori builds and the community. When asking about a setup problem, include your OBS version, which step failed, what you tried, and the result. Keep passwords, stream keys, and private account information out of screenshots.
+Join the [Nori Workshop Discord](https://discord.gg/hzvbG3psG) for Nori builds and the community. When asking about a setup problem, include your OBS version, which step failed, what you tried, and the result. Keep passwords, stream keys, and private account information out of screenshots.
 
 Follow [FredoIndaWRX on YouTube](https://www.youtube.com/@fredoindaWRX) for the next build.
 
